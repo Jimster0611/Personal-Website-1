@@ -12,8 +12,8 @@ function App() {
         <Router>
             <Routes>
                 <Route path = "/" element = {<HomeMenu/>}/>
-                <Route path = "/page2" element = {<AboutMe/>}/>
-                <Route path = "/page3" element = {<SideProjects/>}/>
+                <Route path = "/aboutme" element = {<AboutMe/>}/>
+                <Route path = "/sideprojects" element = {<SideProjects/>}/>
             </Routes>
         </Router>
     )

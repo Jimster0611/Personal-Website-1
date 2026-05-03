@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom"
+import './sideProjects.css'
 
-export function SideProject()
+export function SideProjects()
 {
     return (
-        <>
+        <div>
             <h1> sideProject section </h1>
-        </>
+        </div>
     )
 }
