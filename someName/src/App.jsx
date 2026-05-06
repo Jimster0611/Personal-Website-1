@@ -22,9 +22,10 @@ function App() {
 
     return(
         <Router>
-                <button onClick={() => setToggled(!toggled)} className={`${s.bgOst} ${toggled ? "toggled" : ""}`}>
-                    {toggled ? "Pause Music" : "Play Music"}
-                </button>
+            <button onClick={() => setToggled(!toggled)} className={`${s.bgOst} ${toggled ? "toggled" : ""}`}>
+                {toggled ? "Pause Music" : "Play Music"}
+            </button>
+            
             <Routes>
                 <Route path = "/" element = {<HomeMenu/>}/>
                 <Route path = "/aboutme" element = {<AboutMe/>}/>
