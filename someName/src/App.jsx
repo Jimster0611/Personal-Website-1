@@ -2,7 +2,7 @@ import s from './App.module.css'
 
 //import { Button } from './componets/Button'
 import { useState, useEffect, useRef} from "react";
-import bgSound from "./assets/bgOST.mp3";
+import bgSound from "./assets/audio/bgOST.mp3";
 
 
 import { HashRouter as Router, Routes, Route } from 'react-router-dom'

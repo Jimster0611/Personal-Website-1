@@ -1,16 +1,21 @@
+import { useMemo } from "react";
 import { Link } from "react-router-dom"
 import s from './homeMenu.module.css'
 
-import { Button } from "../componets/Button"
-import bgVideo from "../assets/mainMenuBG.mp4";
-import bgSound from "../assets/bgOST.mp3";
+
+import bgVideo1 from "../assets/vids/mainMenuBG.mp4";
+import bgVideo2 from "../assets/vids/main1.mp4";
 
 export function HomeMenu()
 {
-
+    const selectedVideo = useMemo(() => {
+        const videos = [bgVideo1, bgVideo1];
+        //alter bgVideo1 to 2 once i've found a another good bgvid
+        return videos[Math.floor(Math.random() * videos.length)];
+    }, []);
     return (
         <div className = {s.main}>
-            <video src = {bgVideo} autoPlay loop muted className = {s.bgVideo}/>
+            <video src = {selectedVideo} autoPlay loop muted className = {s.bgVideo}/>
 
             <div className = {s.linksContainer}>
                 <Link to="/" className = {s.specLinks} style={{ transform: 'translate(25%) rotate(-5deg) skewX(-15deg)' }}>
