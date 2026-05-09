@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import '../css/sideProjects.module.css'
+import '../css/sideProjects.css'
 
 export function SideProjects()
 {
