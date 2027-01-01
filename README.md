@@ -1,6 +1,7 @@
 First rendition of my personal website, failed and never got to launch it
 
 **The Story Behind It**
+
 I still remember coding this one during the summer of first year
 
 It was going so nicely, I had already sank in 3-4 weekends by this point. At the time I was in the libary and while trying to run/test it, I had accidentally typed
